@@ -1,14 +1,14 @@
 
 class Solution {
     public boolean isPalindrome(int x) {
-
+// Edge Case
         if (x < 0) {
             return false;
         }
-
+// Initilization
         int original = x;
         int reversed = 0;
-
+// Actual Logic
         while (x > 0) {
             int digit = x % 10;
             reversed = reversed * 10 + digit;
